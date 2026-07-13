@@ -1,0 +1,151 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px; /* Header height */
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(2, 6, 8, 0.4) 0%, rgba(2, 6, 8, 1) 100%);
+  z-index: -1;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 650px;
+  z-index: 1;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  margin-bottom: 30px;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.status-closed {
+  color: #ff3366;
+  font-weight: 800;
+  text-shadow: 0 0 10px rgba(255, 51, 102, 0.5);
+}
+
+.status-divider {
+  color: var(--color-accent);
+  opacity: 0.5;
+}
+
+.status-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 10px;
+  font-size: 1.1rem;
+  padding: 16px 32px;
+}
+
+.hero-image-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-burger {
+  max-width: 120%;
+  width: 600px;
+  filter: drop-shadow(0 0 30px rgba(191, 0, 255, 0.3));
+}
+
+.burger-shadow {
+  width: 300px;
+  height: 20px;
+  background: radial-gradient(ellipse at center, rgba(191, 0, 255, 0.4) 0%, transparent 70%);
+  border-radius: 50%;
+  margin-top: -20px;
+  filter: blur(10px);
+}
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  .hero-burger {
+    width: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 40px;
+  }
+  
+  .status-badge {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-cta {
+    margin: 0 auto;
+  }
+
+  .hero-burger {
+    width: 350px;
+    margin-top: 40px;
+  }
+}

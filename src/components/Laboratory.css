@@ -1,0 +1,190 @@
+.laboratory-section {
+  padding: 100px 0;
+}
+
+.lab-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(20, 20, 30, 0.8) 0%, rgba(10, 10, 15, 0.9) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.lab-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    linear-gradient(90deg, rgba(0, 240, 255, 0.03) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(rgba(0, 240, 255, 0.03) 1px, transparent 1px) 0 0 / 40px 40px;
+  z-index: 0;
+}
+
+.lab-content {
+  flex: 1;
+  max-width: 500px;
+  position: relative;
+  z-index: 1;
+}
+
+.lab-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-accent);
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  border: 1px solid var(--color-accent);
+  padding: 6px 12px;
+  border-radius: 4px;
+  background: rgba(0, 240, 255, 0.1);
+}
+
+.lab-title {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.lab-subtitle {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.lab-price-box {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+  background: rgba(0,0,0,0.5);
+  padding: 15px 25px;
+  border-radius: 12px;
+  border-left: 4px solid var(--color-primary);
+  display: inline-block;
+}
+
+.lab-price-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lab-price-value {
+  display: block;
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.lab-btn {
+  font-size: 1.2rem;
+  padding: 18px 36px;
+}
+
+.lab-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.exploded-burger-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+}
+
+.exploded-img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 40px rgba(0, 240, 255, 0.2));
+}
+
+.scan-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--color-accent);
+  box-shadow: 0 0 20px 5px rgba(0, 240, 255, 0.5);
+  animation: scan 3s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes scan {
+  0% { top: 0; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+.hotspot {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: var(--color-secondary);
+  border-radius: 50%;
+  box-shadow: 0 0 15px var(--color-secondary);
+  cursor: pointer;
+  animation: pulse 2s infinite;
+}
+
+.hotspot::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+  border: 1px solid var(--color-secondary);
+  border-radius: 50%;
+  animation: ripple 2s infinite;
+}
+
+.hotspot-bun { top: 20%; left: 50%; }
+.hotspot-cheese { top: 50%; left: 70%; }
+.hotspot-meat { top: 65%; left: 30%; }
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+@keyframes ripple {
+  0% { transform: scale(0.5); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+@media (max-width: 992px) {
+  .lab-container {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .lab-title {
+    font-size: 2.5rem;
+  }
+  
+  .lab-price-box {
+    margin: 0 auto 30px;
+  }
+  
+  .lab-visual {
+    margin-top: 50px;
+  }
+}

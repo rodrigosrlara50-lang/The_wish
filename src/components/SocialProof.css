@@ -1,0 +1,152 @@
+.social-proof-section {
+  padding: 100px 0;
+  position: relative;
+  background: radial-gradient(circle at center, rgba(191, 0, 255, 0.05) 0%, transparent 70%);
+}
+
+.social-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.terminal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--text-muted);
+  color: var(--text-muted);
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.85rem;
+  margin-bottom: 15px;
+}
+
+.metrics-dashboard {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.metric-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 40px;
+  min-width: 250px;
+  border-top: 2px solid var(--color-primary);
+  background: linear-gradient(180deg, rgba(20, 20, 30, 0.8) 0%, rgba(10, 10, 15, 0.4) 100%);
+}
+
+.metric-box:nth-child(2) {
+  border-top-color: var(--color-accent);
+}
+
+.metric-stars {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.star-icon {
+  color: var(--color-secondary);
+}
+
+.metric-icon {
+  margin-bottom: 15px;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+}
+
+.metric-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.review-card {
+  padding: 30px;
+  position: relative;
+}
+
+.review-card::before {
+  content: '"';
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 5rem;
+  font-family: serif;
+  color: rgba(255, 255, 255, 0.05);
+  line-height: 1;
+}
+
+.review-stars {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 20px;
+}
+
+.review-text {
+  font-size: 1.1rem;
+  color: #fff;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  font-style: italic;
+  position: relative;
+  z-index: 1;
+}
+
+.review-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+}
+
+.user-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.verified-badge {
+  background: var(--color-accent);
+  color: #000;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6rem;
+  font-weight: 900;
+}
